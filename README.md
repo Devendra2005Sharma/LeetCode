@@ -24,4 +24,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Devendra2005Sharma/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+## String
+|  |
+| ------- |
+| [0038-count-and-say](https://github.com/Devendra2005Sharma/LeetCode/tree/master/0038-count-and-say) |
 <!---LeetCode Topics End-->
