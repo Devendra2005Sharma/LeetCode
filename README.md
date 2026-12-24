@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Devendra2005Sharma/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/Devendra2005Sharma/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0128-longest-consecutive-sequence](https://github.com/Devendra2005Sharma/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [2295-replace-elements-in-an-array](https://github.com/Devendra2005Sharma/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Devendra2005Sharma/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [2295-replace-elements-in-an-array](https://github.com/Devendra2005Sharma/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devendra2005Sharma/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
@@ -42,4 +44,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Devendra2005Sharma/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Devendra2005Sharma/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
